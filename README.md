@@ -2,7 +2,7 @@
 
 DASAM SAI SADHVIK, PRN 250200103, Section 2
 
-[Public GitHub repository]()
+[Public GitHub repository]("https://github.com/saisadhvik29-gif/FDE-PROJECT.git")
 
 ## What to open
 
